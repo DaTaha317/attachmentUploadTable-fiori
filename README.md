@@ -38,10 +38,8 @@ A reusable SAPUI5 custom control that provides complete attachment/document uplo
 - [Browser Support](#browser-support)
 - [Dependencies](#dependencies)
 - [Known Limitations](#known-limitations)
-- [License](#license)
 - [Author](#author)
 - [Version](#version)
-- [Contributing](#contributing)
 - [Support](#support)
 
 ## Features
